@@ -1,6 +1,6 @@
 Welcome to the JavaScript_The-Definitive-Guide wiki!
 
-## 스터디 일시
+## 일시 🗓
 0000-00-00
 
 ## 조원(러버덕)🐥
