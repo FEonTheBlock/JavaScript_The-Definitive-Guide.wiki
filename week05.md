@@ -17,7 +17,7 @@
 - [ ] 바름 
 - [ ] 석규
 - [ ] 한결
-- [ ] 효원
+- [x] 효원 [과제 면제권](https://github.com/FEonTheBlock/JavaScript_The-Definitive-Guide/wiki)
 - [ ] 정훈
 - [ ] 원재
 
