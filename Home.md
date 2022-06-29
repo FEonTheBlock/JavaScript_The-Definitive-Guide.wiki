@@ -21,7 +21,7 @@ Study Code : JSD
 - [ ] 지원 : 벌금 50%
 - [ ] 채영 : 바나나우유
 - [ ] 원재 : 스타벅스 아아
-- [ ] 효원 : 과제 면제권
+- [x] 효원 : 과제 면제권 [2022-06-29](https://github.com/FEonTheBlock/JavaScript_The-Definitive-Guide/wiki/week05)
 - [ ] 정민 : 발표 면제권
 ### 2022-06-01
 - [ ] 원재 : 바나나우유
