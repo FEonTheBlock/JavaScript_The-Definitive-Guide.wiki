@@ -14,11 +14,12 @@
 ### 결석
 ### 발표자료
 #### 1,000원
+- [x] 효원 [과제 면제권](https://github.com/FEonTheBlock/JavaScript_The-Definitive-Guide/wiki)
+- [] 원재
+#### 3,000원
 - [ ] 바름 
 - [ ] 석규
 - [ ] 한결
-- [x] 효원 [과제 면제권](https://github.com/FEonTheBlock/JavaScript_The-Definitive-Guide/wiki)
 - [ ] 정훈
-- [ ] 원재
 
 
