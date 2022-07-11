@@ -17,7 +17,7 @@
 - [x] 효원 [과제 면제권](https://github.com/FEonTheBlock/JavaScript_The-Definitive-Guide/wiki)
 - [x] 원재
 #### 3,000원
-- [ ] 바름 
+- [x] 바름 
 - [x] 석규
 - [x] 한결
 - [ ] 정훈
