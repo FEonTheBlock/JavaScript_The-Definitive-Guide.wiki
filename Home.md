@@ -4,8 +4,20 @@ Study Code : JSD
 ## 일시 🗓
 0000-00-00
 
-## 조원(러버덕)🐥
-매주 러버덕 조를 사다리로 정하고 조원들을 여기에 올려드립니다.
+## 멤버 🐥
+- [BAREUM PARK](https://github.com/congaweb)
+- [chaeyoung](https://github.com/coolchaeyoung)
+- [SeokGyu Yoon](https://github.com/dbstjrrb12)
+- [Hangyul](https://github.com/hanana1253)
+- [hhhyyo](https://github.com/hhhyyo)
+- [jhyj0521](https://github.com/jhyj0521)
+- [KJW](https://github.com/jiwonkim0131)
+- [Joonkyu](https://github.com/jkpark104)
+- [Kang Hee](https://github.com/kheeyaa)
+- [Hyeyeon Seo](https://github.com/skojphy)
+- [sonwonjae](https://github.com/sonwonjae)
+- [sosoYim](https://github.com/sosoYim)
+- [hustle-dev](https://github.com/hustle-dev)
 
 ## 학습 범위📚
 매주의 학습 범위 또한 이곳에 적어드립니다.
