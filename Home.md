@@ -2,7 +2,7 @@ Welcome to the JavaScript_The-Definitive-Guide wiki!
 Study Code : JSD
 
 ## 일시 🗓
-0000-00-00
+매주 수 21:00
 
 ## 멤버 🐥
 - [BAREUM PARK](https://github.com/congaweb)
@@ -19,14 +19,6 @@ Study Code : JSD
 - [sosoYim](https://github.com/sosoYim)
 - [hustle-dev](https://github.com/hustle-dev)
 
-## 학습 범위📚
-매주의 학습 범위 또한 이곳에 적어드립니다.
-
-## 벌금 💰
-매주 벌금 대상자 및 지불 여부를 기록합니다.
-### 지각
-### 결석
-### 발표자료
 
 ## 선택 참여 기간 상품 당첨자
 ### 2022-05-25
