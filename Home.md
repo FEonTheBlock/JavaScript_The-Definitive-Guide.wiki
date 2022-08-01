@@ -5,7 +5,7 @@ Study Code : JSD
 매주 수 21:00
 
 ## 멤버 🐥
-- [BAREUM PARK](https://github.com/congaweb)
+- ~~[BAREUM PARK](https://github.com/congaweb)~~ 2022/7월
 - [chaeyoung](https://github.com/coolchaeyoung)
 - [SeokGyu Yoon](https://github.com/dbstjrrb12)
 - [Hangyul](https://github.com/hanana1253)
