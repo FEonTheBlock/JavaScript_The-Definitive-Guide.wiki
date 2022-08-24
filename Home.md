@@ -6,9 +6,9 @@ Study Code : JSD
 
 ## 멤버 🐥
 - ~~[BAREUM PARK](https://github.com/congaweb)~~ 2022/7월
-- [chaeyoung](https://github.com/coolchaeyoung)
+- ~~[chaeyoung](https://github.com/coolchaeyoung)~~
 - [SeokGyu Yoon](https://github.com/dbstjrrb12)
-- [Hangyul](https://github.com/hanana1253)
+- ~~[Hangyul](https://github.com/hanana1253)~~
 - [hhhyyo](https://github.com/hhhyyo)
 - [jhyj0521](https://github.com/jhyj0521)
 - [KJW](https://github.com/jiwonkim0131)
