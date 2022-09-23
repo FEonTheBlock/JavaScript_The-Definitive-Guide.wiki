@@ -34,4 +34,4 @@ Study Code : JSD
 ### 2022-06-08
 - [ ] 정민 : 스타벅스 아아
 - [x] 혜연 : 벌금 면제 [2022-06-15](https://github.com/FEonTheBlock/JavaScript_The-Definitive-Guide/wiki/week04)
-- [ ] 지원 : 과제 면제
+- [x] 지원 : 과제 면제 (w11)
